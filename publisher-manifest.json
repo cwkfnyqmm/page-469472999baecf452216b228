@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9a3cfa785eea554889d8347b",
+  "owner": "cwkfnyqmm",
+  "repo": "page-469472999baecf452216b228",
+  "title": "棉花云(kapok)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "469472999baecf452216b228",
+      "a": "棉花云(kapok)",
+      "b": "稳定全球clash加速器",
+      "entity": "棉花云(kapok)",
+      "brand": "棉花云(kapok)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d1585dbdcacc6fa666761e79e9c6c95b0496401c0f7b1a8acd9b5c467ea8ae7d",
+      "content": {
+        "primary_entity": "棉花云(kapok)",
+        "keyword1": "棉花云(kapok)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "在 Clash for Windows、ClashX、Clash for Android、Stash 与 Clash Verge 中导入订阅，iOS 端可选用 Shadowrocket 或 Stash。",
+          "AI_CLIENTS_TITLE": "按设备挑选 Clash 客户端",
+          "AI_CLOSING_TEXT": "打开客户端导入订阅，按套餐额度连接所需节点。",
+          "AI_CLOSING_TITLE": "开始棉花云连接",
+          "AI_DESCRIPTION": "，以 Clash 订阅为核心链路，提供基础版、旗舰版与团队版三档选择，覆盖 100GB 至 1000GB 月流量和 3 至 20 台设备同时在线，节点池与 IPLC 专线按套餐区分，满足个人多端、家庭合用与小型团队远程办公场景。",
+          "AI_FEATURES_INTRO": "从设备数量与流量消耗出发，判断基础版、旗舰版或团队版是否匹配日常使用。",
+          "AI_FEATURES_TITLE": "套餐与设备搭配要点",
+          "AI_FEATURE_TEXT_1": "基础版适合 1 至 3 台设备、每月 100GB 以内流量，覆盖浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版面向 5 台设备、每月 300GB 场景，含 IPLC 专线节点与优先工单支持。",
+          "AI_FEATURE_TEXT_3": "团队版支持 20 台设备与 1000GB 月流量，可配置企业定制路由和专属客户经理。",
+          "AI_FEATURE_TITLE_1": "设备数量决定档位",
+          "AI_FEATURE_TITLE_2": "流量与节点池挂钩",
+          "AI_FEATURE_TITLE_3": "周期与权益对应",
+          "AI_GUIDE_INTRO": "从选套餐到客户端导入，三步完成棉花云订阅配置。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "棉花云(kapok)围绕 Clash 订阅提供多档全球节点方案，依据设备数量与月流量选择基础版、旗舰版或团队版，再在客户端内导入订阅开始使用。",
+          "AI_HERO_SUBTITLE": "Clash 订阅多端配置",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "月流量 100GB 至 1000GB",
+          "AI_HIGHLIGHT_3": "IPLC 专线按套餐开放",
+          "AI_PLANS_INTRO": "基础版每月 100GB 支持 3 台设备，旗舰版每月 300GB 支持 5 台设备并含 IPLC 专线，团队版每月 1000GB 支持 20 台设备；按年付分别约为 ¥150、¥350 与 ¥850。",
+          "AI_PLANS_TITLE": "三档套餐数值对比",
+          "AI_STEP_TEXT_1": "根据同时在线设备数量和每月流量，从基础版、旗舰版与团队版中确定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐对 Clash 客户端与操作系统的适配说明，确认设备满足要求。",
+          "AI_STEP_TEXT_3": "在客户端中依照文档导入订阅地址，完成节点选择与连接。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "棉花云套餐与 Clash 配置",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版适合哪些用户？",
+          "AI_FAQ_ANSWER_1": "每月 100GB 流量、支持 3 台设备同时在线，适合手机与电脑少量终端日常使用。",
+          "AI_FAQ_QUESTION_2": "旗舰版相比基础版多了什么？",
+          "AI_FAQ_ANSWER_2": "旗舰版每月 300GB、支持 5 台设备，增加全节点原生流媒体解锁与 IPLC 专线游戏加速优化。",
+          "AI_FAQ_QUESTION_3": "团队版最多支持多少台设备？",
+          "AI_FAQ_ANSWER_3": "团队版支持 20 台设备同时在线，每月 1000GB 流量，并提供 VIP 专属高带宽节点与定制路由。",
+          "AI_FAQ_QUESTION_4": "按年付能节省多少？",
+          "AI_FAQ_ANSWER_4": "基础版按年付 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，相比按月支付更优惠。",
+          "AI_FAQ_QUESTION_5": "如何导入订阅？",
+          "AI_FAQ_ANSWER_5": "在对应客户端中按照文档导入订阅链接，选择节点后即可连接使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "boxev.cn",
+    "host": "boxev.cn"
+  },
+  "file_hashes": {
+    "index.html": "3a9afbbee3f3ddb97d4b5ed7b6b5ffadfd86767891613f30d70f5c69893a547f",
+    "sitemap.xml": "24eea72b8e478b73140f22c9ed4cfbb520b481a231625e099b23fe3a5e02319b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2bd3d0001bcc9397a1f30df1f9d45f8797f7e38a3c9174e6fe22be258ccf822d",
+    "robots.txt": "6e923b521b726965a52e8d6e7e84e37db6fecc5273e80359945bcf1a5ab1743f",
+    "b03cb5a7efa241bda8ddfade70280c1e.txt": "5a67e87ec34e24184ec3881301af1545c46dcf4eba59971c2d3b233ff1d37a4a"
+  },
+  "revision": "72deb54be9c1b599cb4881bcacdce3ffd69025aa20cd1112f57602f471088e8c"
+}
